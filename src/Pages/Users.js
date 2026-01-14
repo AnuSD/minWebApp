@@ -17,6 +17,7 @@ const Users = () => {
   useEffect(() => {
     setLoading(true);
     // fetch("https://reqres.in/api/users?per_page=12")
+    //above API url have the cloudflare robot check so i have used below api url
     fetch("https://dummyjson.com/users")
       .then(res => {
         console.log("res=",res)
